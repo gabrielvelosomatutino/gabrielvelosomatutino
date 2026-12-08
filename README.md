@@ -35,7 +35,5 @@ Analista de dados e BI em Brasília. Monto painéis, relatórios recorrentes e a
 
 ## Atividade no GitHub
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielvelosomatutino&layout=compact&hide_border=true&bg_color=F4F1EA&title_color=1C1B19&text_color=6B675F&langs_count=6" alt="Linguagens mais usadas por Gabriel">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gabrielvelosomatutino&show_icons=true&hide_border=true&bg_color=F4F1EA&title_color=1C1B19&text_color=6B675F&icon_color=1E5B4F&include_all_commits=true" alt="Estatísticas de Gabriel no GitHub">
-</p>
+![Linguagens nos repositórios de Gabriel](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gabrielvelosomatutino&theme=github_dark)
+![Atividade de Gabriel no GitHub](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gabrielvelosomatutino&theme=github_dark)
