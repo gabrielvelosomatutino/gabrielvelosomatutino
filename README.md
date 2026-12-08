@@ -1,12 +1,15 @@
 # Oi, eu sou o Gabriel Veloso
 
-Analista de dados e BI. Monto painéis, relatórios recorrentes e automações de coleta de dados para clientes institucionais, com Power BI, Looker Studio, Python e SQL.
+Analista de dados e BI em Brasília. Monto painéis, relatórios recorrentes e automações de coleta de dados para clientes institucionais, com Power BI, Looker Studio, Python e SQL.
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1E5B4F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gabrielvelosomatutino.github.io/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-B6F24A?style=for-the-badge&logo=googlechrome&logoColor=black)](https://gabrielvelosomatutino.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-veloso-m/)
 [![E-mail](https://img.shields.io/badge/E--mail-C8553D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:velosogabriel5@gmail.com)
 
 ## Projetos em destaque
+
+**🧠 Muganga Hub** · Plataforma de inteligência que liderei na agência. Coleta sozinha, duas vezes por dia, as métricas de cinco redes sociais, monitora notícias e projetos de lei com IA, tem um portal separado para cada cliente e manda alertas no WhatsApp. Feita com Next.js, Supabase e Gemini. O código é privado.
+[Ver o case](https://gabrielvelosomatutino.github.io/#hub-t)
 
 **📊 Desempenho em redes sociais** · Painel interativo com Instagram, Facebook e LinkedIn de uma instituição fictícia, com dados simulados em Python. Mostra onde está o alcance, que formato gera conversa e o que vale repetir.
 [Abrir painel](https://gabrielvelosomatutino.github.io/painel-redes-sociais/) · [Ver código](https://github.com/gabrielvelosomatutino/painel-redes-sociais)
