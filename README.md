@@ -1,6 +1,6 @@
 # Oi, eu sou o Gabriel Veloso
 
-Analista de dados e BI em Brasília. Monto painéis, relatórios recorrentes e automações de coleta de dados para clientes institucionais, com Power BI, Looker Studio, Python e SQL.
+Analista de dados e BI. Monto painéis, relatórios recorrentes e automações de coleta de dados para clientes institucionais, com Power BI, Looker Studio, Python e SQL.
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-1E5B4F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gabrielvelosomatutino.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-veloso-m/)
